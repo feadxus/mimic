@@ -13,12 +13,9 @@ jobs:
       matrix:
         arch:
           - x86_64
-          - arm_cortex-a7
           - aarch64_generic
-          - mipsel_24kc
         revision:
-          - SNAPSHOT
-          - openwrt-24.10
+          - openwrt-25.12
     steps:
       - uses: actions/checkout@v4
         with:
